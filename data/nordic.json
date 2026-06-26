@@ -1,0 +1,289 @@
+{
+  "productName": "Nordic Diet Companion",
+  "indexName": "Nordic Diet Research",
+  "liveUrl": "https://coppersuncompanion.com/nordic/research",
+  "appUrl": "https://coppersuncompanion.com/nordic",
+  "lastVerified": "June 2026",
+  "healthDomain": true,
+  "generated": "derived from canonical config; do not hand-edit",
+  "topics": [
+    {
+      "slug": "what-defines-the-nordic-diet",
+      "title": "What Defines the Nordic Diet",
+      "question": "How do researchers define and measure the Nordic diet, and what do the validated indices find?",
+      "sources": [
+        {
+          "title": "Guidelines for the New Nordic Diet",
+          "type": "paper",
+          "source": "Mithril C, et al. — Public Health Nutrition, 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22251407/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers how the New Nordic Diet is formally defined. The 2012 consensus guidelines set out the pattern across 3 organising principles — more calories from plant foods and fewer from meat, more foods from the sea and lakes, and more foods from the wild countryside — translated into named staples such as whole-grain rye, berries, cabbage, and fish. It is a normative definition rather than a test of health outcomes, so it reports no effect sizes.",
+          "examines": "the formal consensus definition and design principles of the New Nordic Diet.",
+          "whyIncluded": "the consensus paper that defines the New Nordic Diet pattern."
+        },
+        {
+          "title": "The Healthy Nordic Food Index and Total Mortality",
+          "type": "paper",
+          "source": "Olsen A, et al. — The Journal of Nutrition, 2011",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21346102/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers the food index used to score Nordic eating and its link to mortality. In the Danish Diet, Cancer and Health cohort of 57,053 adults followed about 12 years, the Healthy Nordic Food Index — built from fish, cabbage, rye bread, oatmeal, apples and pears, and root vegetables — was associated with lower all-cause mortality, a mortality rate ratio of 0.96 (95% CI 0.92 to 0.99) per 1-point higher score. The study is observational with a single baseline food questionnaire, and the women's confidence interval reached up to 1.00.",
+          "examines": "the construction of the Healthy Nordic Food Index and its association with all-cause mortality.",
+          "whyIncluded": "the cohort study that built the Healthy Nordic Food Index."
+        },
+        {
+          "title": "The Baltic Sea Diet Score (Index Development)",
+          "type": "paper",
+          "source": "Kanerva N, et al. — Public Health Nutrition, 2014",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24172174/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers a second tool for scoring Nordic eating. The 2014 paper developed the Baltic Sea Diet Score from 9 dietary components in a Finnish FINRISK sample of 4,710 adults, and a higher score correlated with more fibre, iron, and vitamins A, C, D and folate, and with less saturated fat and alcohol. It validates the score against nutrient intake rather than disease outcomes, and relies on a self-reported food questionnaire.",
+          "examines": "the development of the Baltic Sea Diet Score and its nutrient correlates.",
+          "whyIncluded": "the development of the Baltic Sea Diet Score scoring tool."
+        },
+        {
+          "title": "Healthy Nordic Food Index and Cardiovascular Disease in Swedish Women",
+          "type": "paper",
+          "source": "Roswall N, et al. — Journal of Internal Medicine, 2015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/25991078/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers whether the Nordic food index predicts heart disease. In a Swedish cohort of 43,310 women with 8,383 cardiovascular events, the study found no association between the Healthy Nordic Food Index and overall cardiovascular disease risk; an inverse signal appeared only within a former-smoker subgroup. The result is observational, and the lone subgroup finding may reflect chance.",
+          "examines": "whether Healthy Nordic Food Index adherence predicts incident cardiovascular disease in women.",
+          "whyIncluded": "a cohort testing the Nordic food index against cardiovascular disease, with a null overall result."
+        },
+        {
+          "title": "Nordic and Mediterranean Diet Scores and Chronic Disease (EPIC-Potsdam)",
+          "type": "paper",
+          "source": "Galbete C, et al. — BMC Medicine, 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29945632/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers how the Nordic pattern performs outside the Nordic region. In the German EPIC-Potsdam cohort of 27,548 adults followed about 10.6 years, a Nordic diet score showed only statistically non-significant inverse associations with heart attack and, in men, stroke, and no association with cancer, while a Mediterranean score reached significance for type 2 diabetes (hazard ratio 0.93 per standard deviation, 95% CI 0.88 to 0.98). The Nordic associations did not reach significance and were tested in a non-Nordic population.",
+          "examines": "Nordic versus Mediterranean diet scores against diabetes, heart attack, stroke, and cancer in a German cohort.",
+          "whyIncluded": "a cohort comparing Nordic and Mediterranean scores outside the Nordic region."
+        },
+        {
+          "title": "Healthy Nordic Food Index and Type 2 Diabetes",
+          "type": "paper",
+          "source": "Lacoppidan SA, et al. — Nutrients, 2015",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/26506373/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers the Nordic food index and diabetes risk. In the Danish Diet, Cancer and Health cohort of 57,053 adults with 7,366 incident type 2 diabetes cases over a median 15.3 years, high adherence to the Healthy Nordic Food Index (score 5 to 6) versus low adherence (score 0) was associated with a hazard ratio of 0.75 (95% CI 0.61 to 0.92) in women and 0.62 (95% CI 0.53 to 0.71) in men. It is observational and draws on the same Danish cohort as the index's original mortality study, so the two are not independent.",
+          "examines": "Healthy Nordic Food Index adherence and incident type 2 diabetes in a Danish cohort.",
+          "whyIncluded": "a cohort of the Nordic food index and type 2 diabetes risk."
+        }
+      ]
+    },
+    {
+      "slug": "nordic-diet-trials",
+      "title": "The Nordic Diet in Randomized Trials",
+      "question": "What did randomized controlled trials of the Nordic diet actually find?",
+      "sources": [
+        {
+          "title": "Healthy Nordic Diet and Cardiovascular Risk Factors (NORDIET)",
+          "type": "paper",
+          "source": "Adamsson V, et al. — Journal of Internal Medicine, 2011",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20964740/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers a controlled trial of a Nordic diet on cardiovascular risk markers. In NORDIET, a 6-week randomized trial of 88 mildly high-cholesterol adults (86 completed) given all their food, the Nordic diet lowered LDL cholesterol by 21% and systolic blood pressure by about 5% versus a usual Western diet, with no significant change in triglycerides or glucose. The trial lasted only 6 weeks and provided every meal free of charge, conditions that do not reflect everyday eating.",
+          "examines": "a 6-week controlled-feeding trial of a Nordic diet and LDL cholesterol.",
+          "whyIncluded": "a randomized controlled-feeding trial of a Nordic diet and cardiovascular markers."
+        },
+        {
+          "title": "Isocaloric Nordic Diet, Lipids and Inflammation (SYSDIET)",
+          "type": "paper",
+          "source": "Uusitupa M, et al. — Journal of Internal Medicine, 2013",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/23398528/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers a weight-stable trial that separates diet from weight loss. In SYSDIET, a multicenter randomized trial of 200 adults with metabolic syndrome (166 completed) held at stable weight for 18 to 24 weeks, the Nordic diet lowered non-HDL cholesterol (between-group difference −0.18 mmol/L, 95% CI −0.35 to −0.01) and an inflammation marker, while insulin sensitivity, glucose, and blood pressure did not change significantly. About 17% of participants dropped out, more of them in the control group.",
+          "examines": "an isocaloric Nordic-diet trial isolating diet effects from weight loss.",
+          "whyIncluded": "a weight-stable randomized trial of a Nordic diet and cardiometabolic markers."
+        },
+        {
+          "title": "New Nordic Diet, Weight and Blood Pressure (RCT)",
+          "type": "paper",
+          "source": "Poulsen SK, et al. — American Journal of Clinical Nutrition, 2014",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24257725/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers whether a Nordic diet drives weight loss. In a 26-week randomized trial of 181 centrally obese adults (147 completed) given all their food to eat freely, the New Nordic Diet produced 4.7 kg of weight loss versus 1.5 kg on an average Danish diet (adjusted difference −3.2 kg, 95% CI −4.6 to −1.8), along with lower blood pressure. All foods were supplied free at a dedicated shop, strong adherence support that is hard to reproduce in everyday life.",
+          "examines": "a 6-month trial of a New Nordic Diet and weight loss.",
+          "whyIncluded": "a randomized trial of an ad libitum New Nordic Diet and body weight."
+        },
+        {
+          "title": "Nordic Dietary Patterns and Cardiometabolic Outcomes (GRADE Meta-Analysis)",
+          "type": "paper",
+          "source": "Massara P, et al. — Diabetologia, 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/36008559/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers the pooled size and certainty of the Nordic-diet evidence. This 2022 GRADE-assessed review pooled 15 cohorts (over 1 million people) and 6 randomized trials (717 people) and found the trials lowered LDL cholesterol by a small amount (mean difference −0.26 mmol/L, 95% CI −0.52 to 0.00) and the cohorts linked the pattern to slightly lower cardiovascular disease (relative risk 0.93, 95% CI 0.88 to 0.99), with most other effects trivial. The authors rated the certainty of the headline results as low.",
+          "examines": "a GRADE meta-analysis pooling the Nordic-diet trial and cohort evidence.",
+          "whyIncluded": "a meta-analysis estimating the size and certainty of Nordic-diet effects."
+        },
+        {
+          "title": "Nordic Diet and Blood-Glucose Control (Meta-Analysis)",
+          "type": "paper",
+          "source": "Zimorovat A, et al. — Acta Diabetologica, 2020",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/31172295/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers whether a Nordic diet improves blood sugar. Pooling 6 randomized trials and 618 participants, the 2020 meta-analysis found no significant change in fasting blood glucose (weighted mean difference −0.05 mmol/L, 95% CI −0.13 to 0.01) and no change in post-meal glucose, while fasting insulin and an insulin-resistance measure did fall. The trials were few and short.",
+          "examines": "a meta-analysis of Nordic-diet trials and blood-glucose markers.",
+          "whyIncluded": "a meta-analysis of the Nordic diet and glycemic control, with a null primary result."
+        }
+      ]
+    },
+    {
+      "slug": "whole-grains-and-rye",
+      "title": "Whole Grains, Rye & Fiber",
+      "question": "What does research show about whole grains and rye, the backbone of the Nordic diet?",
+      "sources": [
+        {
+          "title": "Whole Grain Intake and Mortality (Dose-Response Meta-Analysis)",
+          "type": "paper",
+          "source": "Aune D, et al. — BMJ, 2016",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27301975/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers whole grains, the backbone of Nordic eating, and long-term outcomes. Pooling 45 cohort studies and 705,253 people, the 2016 dose-response meta-analysis found each 90 grams a day of whole grain was associated with lower all-cause mortality (relative risk 0.83, 95% CI 0.77 to 0.90) and lower cardiovascular disease (0.78, 95% CI 0.73 to 0.85). The studies are observational, so healthier overall lifestyles among whole-grain eaters may explain part of the link.",
+          "examines": "a dose-response meta-analysis of whole-grain intake and mortality.",
+          "whyIncluded": "a meta-analysis of whole-grain intake and long-term outcomes."
+        },
+        {
+          "title": "Rye Bread Breakfasts and Satiety (Randomized Crossover)",
+          "type": "paper",
+          "source": "Isaksson H, et al. — Nutrition Journal, 2009",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19709412/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers whether rye is more filling than wheat. In a randomized crossover study of 16 people, three different rye-bread breakfasts increased satiety and lowered hunger and the desire to eat over the morning compared with refined wheat bread, with rye-bran bread the most filling. The sample was small and mostly female, and the study measured subjective ratings rather than how much people actually ate.",
+          "examines": "a crossover study of rye versus wheat bread on morning appetite ratings.",
+          "whyIncluded": "a trial of rye bread and satiety versus refined wheat."
+        },
+        {
+          "title": "Rye Breads, Postprandial Insulin and Glucose (Crossover)",
+          "type": "paper",
+          "source": "Rosén LA, et al. — Nutrition Journal, 2009",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19781071/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers how rye affects blood sugar and insulin. In a randomized crossover study of 12 healthy adults, whole-grain and endosperm rye breads produced significantly lower insulin responses than white wheat bread, and a lower insulin peak was tied to a smoother later blood-sugar profile (correlation 0.38). The sample was very small and the test was a single meal, so it speaks to the immediate response, not long-term effects.",
+          "examines": "a single-meal crossover of rye versus wheat bread on insulin response.",
+          "whyIncluded": "a trial of rye bread and the postprandial insulin and glucose response."
+        },
+        {
+          "title": "Fermented and Unfermented Rye Crispbread on Appetite (Crossover)",
+          "type": "paper",
+          "source": "Johansson DP, et al. — PLoS One, 2015",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4380355/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers whether the type of rye preparation changes appetite. In a randomized crossover trial of 23 people, sourdough-fermented and unfermented whole-grain rye crispbreads produced no significant difference in any appetite rating, though the unfermented version lowered the post-meal insulin response by about 17%. The study measured subjective appetite over a single meal without recording how much people later ate.",
+          "examines": "a crossover trial of fermented versus unfermented rye crispbread on appetite.",
+          "whyIncluded": "a trial of rye crispbread type and appetite, with a null appetite result."
+        },
+        {
+          "title": "Rye Porridge Breakfast, Satiety and Energy Intake (Crossover)",
+          "type": "paper",
+          "source": "Isaksson H, et al. — Food & Nutrition Research, 2008",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19109656/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers whether rye's filling effect leads to eating less. In a randomized crossover study of 22 adults, whole-grain rye porridge prolonged satiety and lowered hunger for up to 8 hours compared with refined wheat bread, but it had no significant effect on how much people ate at a later meal. The satiety improvement did not carry through to measured food intake, and the sample was small.",
+          "examines": "a crossover study of rye porridge on satiety and later energy intake.",
+          "whyIncluded": "a trial of rye porridge satiety and its effect on later eating."
+        },
+        {
+          "title": "Rye Variety, Glycemic Response and Satiety (Crossover)",
+          "type": "paper",
+          "source": "Rosén LA, et al. — Journal of Agricultural and Food Chemistry, 2011",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21981244/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers whether all rye breads behave the same way. In a randomized crossover study of 20 healthy adults, some whole-grain rye varieties produced lower glycemic and insulin indices than white wheat bread while others did not reach significance, and a higher insoluble-fibre content tracked with greater reported satiety. The effects depended on the rye variety, and the test was a single meal in a small group.",
+          "examines": "a crossover study of how rye cultivar affects the glycemic and satiety response.",
+          "whyIncluded": "a trial showing rye's glycemic effect varies by cultivar."
+        }
+      ]
+    },
+    {
+      "slug": "fish-and-seafood",
+      "title": "Fish & Seafood",
+      "question": "What does research show about fish and seafood, eaten a few times a week in the Nordic diet?",
+      "sources": [
+        {
+          "title": "Herring Intake and Blood Lipids in Overweight Men (Crossover)",
+          "type": "paper",
+          "source": "Lindqvist HM, et al. — British Journal of Nutrition, 2009",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18634706/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers a traditional Nordic fish and blood lipids. In a randomized crossover trial, 35 overweight men ate 150 grams of baked herring 5 days a week for 6 weeks versus a lean-meat reference diet, and the only significant change was a slightly higher HDL cholesterol (1.04 versus 0.99 mmol/L). LDL, total cholesterol, and the inflammation and oxidation markers did not change, and the sample was small and male-only.",
+          "examines": "a crossover trial of herring versus lean meat on blood lipids.",
+          "whyIncluded": "a feeding trial of herring, a Nordic fish, and blood lipids."
+        },
+        {
+          "title": "Fatty and Lean Fish and Lipoprotein Subclasses in Heart Disease (RCT)",
+          "type": "paper",
+          "source": "Erkkilä AT, et al. — Journal of Clinical Lipidology, 2014",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24528693/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers how fish changes the detail of blood lipids. In a randomized trial of 33 people with coronary heart disease eating at least four fish meals a week for 8 weeks, fatty fish increased the cholesterol carried in very large HDL particles but did not change the size of LDL or VLDL particles. The per-group samples were very small, so the clinical meaning of these subclass shifts is uncertain.",
+          "examines": "a trial of fatty versus lean fish on lipoprotein subclasses in heart disease.",
+          "whyIncluded": "a trial of fish intake and detailed lipoprotein subclasses."
+        },
+        {
+          "title": "Fatty and Lean Fish and Blood Pressure in Heart Disease (RCT)",
+          "type": "paper",
+          "source": "Erkkilä AT, et al. — European Journal of Nutrition, 2008",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/18665413/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers whether fish lowers blood pressure. In a randomized pilot of 33 medicated coronary-heart-disease patients eating at least four fish meals a week for 8 weeks, blood pressure fell in the lean-fish group (about 3.5% systolic and 4.6% diastolic) but not in the fatty-fish group. The trial was a small pilot, and the reduction appeared with lean rather than fatty fish, against the usual expectation.",
+          "examines": "a pilot trial of fatty versus lean fish on blood pressure.",
+          "whyIncluded": "a trial of fish intake and blood pressure in heart-disease patients."
+        },
+        {
+          "title": "Fish Consumption and Mortality (Dose-Response Meta-Analysis)",
+          "type": "paper",
+          "source": "Jayedi A, et al. — Public Health Nutrition, 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/29317009/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers fish intake and long-term outcomes. Pooling 14 cohorts and 911,348 people, the 2018 dose-response meta-analysis found each 20 grams a day of fish was associated with slightly lower cardiovascular mortality (relative risk 0.96, 95% CI 0.94 to 0.98) and a borderline link to all-cause mortality (0.98, 95% CI 0.97 to 1.00). The all-cause association was highly variable across studies and significant mainly in Asian rather than Western populations.",
+          "examines": "a dose-response meta-analysis of fish intake and mortality.",
+          "whyIncluded": "a meta-analysis of fish intake and cardiovascular and total mortality."
+        },
+        {
+          "title": "Fish Consumption and Cardiovascular Events in Diabetes (Swedish Cohort)",
+          "type": "paper",
+          "source": "Wallin A, et al. — Clinical Nutrition, 2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28185684/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers fish intake in Nordic cohorts of people with diabetes. Following 2,225 Swedish adults with type 2 diabetes for up to 15 years, eating more than three fish servings a week versus three or fewer a month was associated with a lower risk of heart attack (hazard ratio 0.60, 95% CI 0.39 to 0.92) but no association with stroke (1.04) and a borderline link to total mortality. It is observational, and the benefit was specific to heart attack.",
+          "examines": "a Swedish cohort of fish intake and cardiovascular events in type 2 diabetes.",
+          "whyIncluded": "a Nordic cohort of fish intake and heart events in diabetes."
+        }
+      ]
+    },
+    {
+      "slug": "berries-vegetables-plant-foods",
+      "title": "Berries, Vegetables & Plant Foods",
+      "question": "What does research show about the berries, vegetables, and legumes of the Nordic diet?",
+      "sources": [
+        {
+          "title": "Whole Grains, Fish and Bilberries on Glucose and Lipids (Sysdimet RCT)",
+          "type": "paper",
+          "source": "Lankinen M, et al. — PLoS One, 2011",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21901116/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers Nordic plant foods within a whole-diet trial. In the 12-week Sysdimet trial of 106 adults with impaired glucose metabolism, a diet pairing bilberries with whole grains and fatty fish lowered the 2-hour glucose response and shifted the blood-fat profile compared with control. Because the bilberries came alongside whole grains and fish, the berry effect cannot be separated from the other foods, and the outcomes were metabolic markers rather than health events.",
+          "examines": "a trial of a bilberry, whole-grain, and fish diet on glucose and lipids.",
+          "whyIncluded": "a trial of Nordic plant foods within a whole-diet pattern."
+        },
+        {
+          "title": "Isolated Bilberry Anthocyanins and Blood Lipids (RCT)",
+          "type": "paper",
+          "source": "Aboufarrag HT, et al. — Molecular Nutrition & Food Research, 2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35385209/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers whether the active compound in bilberries changes cholesterol. In a randomized, double-blind, placebo-controlled crossover trial of 52 adults with high cholesterol taking 320 mg a day of isolated anthocyanins for 28 days, neither bilberry nor black-rice anthocyanins significantly changed LDL, HDL, total cholesterol, or triglycerides. The trial tested a purified extract rather than whole bilberries, and each phase lasted only 28 days.",
+          "examines": "a trial of isolated bilberry anthocyanins on blood lipids.",
+          "whyIncluded": "a trial of purified bilberry anthocyanins and cholesterol, with a null result."
+        },
+        {
+          "title": "Fruit and Vegetable Intake and Mortality (Dose-Response Meta-Analysis)",
+          "type": "paper",
+          "source": "Aune D, et al. — International Journal of Epidemiology, 2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28338764/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers the vegetables and fruit central to Nordic eating and long-term outcomes. Pooling 95 cohort studies, the 2017 dose-response meta-analysis found each 200 grams a day of fruit and vegetables was associated with lower cardiovascular disease (relative risk 0.92, 95% CI 0.90 to 0.95) and all-cause mortality (0.90, 95% CI 0.87 to 0.93), with benefits up to about 800 grams a day. The studies are observational, so healthy-eater patterns may account for part of the association.",
+          "examines": "a dose-response meta-analysis of fruit and vegetable intake and mortality.",
+          "whyIncluded": "a meta-analysis of vegetable and fruit intake and long-term outcomes."
+        },
+        {
+          "title": "Non-Soy Legumes and Blood Cholesterol (Meta-Analysis of RCTs)",
+          "type": "paper",
+          "source": "Bazzano LA, et al. — Nutrition, Metabolism and Cardiovascular Diseases, 2011",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/19939654/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers legumes, a Nordic plant-protein staple, and cholesterol. Pooling 10 randomized trials and 268 participants, the 2011 meta-analysis found non-soy legumes — beans, peas, and lentils — lowered total cholesterol by 11.8 mg/dL (95% CI −16.1 to −7.5) and LDL cholesterol by 8.0 mg/dL (95% CI −11.4 to −4.6). The pooled sample was small and the trials short and varied.",
+          "examines": "a meta-analysis of non-soy legumes and blood cholesterol.",
+          "whyIncluded": "a meta-analysis of legumes and cholesterol."
+        },
+        {
+          "title": "Lingonberries and the Glycemic Response to Sugar (Crossover)",
+          "type": "paper",
+          "source": "Linderborg KM, et al. — Nutrition Research, 2012",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22901554/",
+          "capsule": "Nordic Diet Companion research surfaced this report because it covers a native Nordic berry and blood sugar. In a 2012 randomized crossover trial in healthy volunteers, lingonberries eaten together with added glucose produced no significant difference in the post-meal blood-sugar rise even though the berries added their own sugars, and when fat was added instead of glucose, no glucose- or fat-lowering effect appeared. It was an acute single-meal test in a small group of healthy men, not a measure of long-term effects.",
+          "examines": "a single-meal crossover of lingonberries on the blood-sugar response to sugar.",
+          "whyIncluded": "a trial of a Nordic berry and the post-meal blood-sugar response."
+        }
+      ]
+    }
+  ]
+}
