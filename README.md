@@ -4,7 +4,7 @@ Nordic Diet Companion curates the primary research behind the Nordic diet — th
 
 > **Educational information, not medical advice.** This is a curated summary of published research for general information. It is not medical advice and not a recommendation to start, stop, or change any diet, supplement, or treatment. Talk to a qualified healthcare professional before making changes. Nordic Diet Companion and Copper Sun Content and Creative, LLC are not medical providers; individual results vary.
 
-The curated research behind **[Nordic Diet Companion](https://coppersuncompanion.com/nordic)** — **27 primary sources** across 5 topics, each verified by fetching the source and annotated with what it actually found. Live, linked version: <https://coppersuncompanion.com/nordic/research>.
+The curated research behind **[Nordic Diet Companion](https://coppersuncompanion.com/nordic)** — **32 primary sources** across 6 topics, each verified by fetching the source and annotated with what it actually found. Live, linked version: <https://coppersuncompanion.com/nordic/research>.
 
 ## Topics
 
@@ -13,13 +13,14 @@ The curated research behind **[Nordic Diet Companion](https://coppersuncompanion
 - [Whole Grains, Rye & Fiber](topics/whole-grains-and-rye.md) — 6 sources: What does research show about whole grains and rye, the backbone of the Nordic diet?
 - [Fish & Seafood](topics/fish-and-seafood.md) — 5 sources: What does research show about fish and seafood, eaten a few times a week in the Nordic diet?
 - [Berries, Vegetables & Plant Foods](topics/berries-vegetables-plant-foods.md) — 5 sources: What does research show about the berries, vegetables, and legumes of the Nordic diet?
+- [Rapeseed Oil & Nordic Fats](topics/rapeseed-oil-and-fats.md) — 5 sources: What does research show about rapeseed (canola) oil, the main cooking fat of the Nordic diet?
 
 ## How this index is built
 
 - **Primary sources only**, each verified by fetching it — it resolves and is **not retracted**. No source is written from memory.
 - **Neutral:** every entry reports what a source found, attributed, with its limitations. It recommends nothing and draws no conclusions.
 - **Balanced on purpose:** null, mixed, and adverse findings are included, not just the favorable ones.
-- **Last verified:** June 2026.
+- **Last verified:** September 2026.
 - **Generated from a single canonical config** — this repo is a derived mirror; it is not hand-edited.
 
 ## Machine-readable
