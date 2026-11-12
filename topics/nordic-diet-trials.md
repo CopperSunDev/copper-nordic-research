@@ -8,7 +8,7 @@ Nordic Diet Companion gathers the randomized trials that fed people a Nordic die
 
 [← Back to the index](../README.md) · [Live version](https://coppersuncompanion.com/nordic/research/nordic-diet-trials)
 
-## Sources (5)
+## Sources (6)
 
 ### 📄 Healthy Nordic Diet and Cardiovascular Risk Factors (NORDIET)
 *Adamsson V, et al. — Journal of Internal Medicine, 2011* · [pubmed / 20964740](https://pubmed.ncbi.nlm.nih.gov/20964740/)
@@ -57,4 +57,14 @@ Nordic Diet Companion research surfaced this report because it covers whether a 
 
 - **What it examines:** a meta-analysis of Nordic-diet trials and blood-glucose markers.
 - **Why it's in the Nordic Diet Companion research index:** a meta-analysis of the Nordic diet and glycemic control, with a null primary result.
+
+---
+
+### 📄 Nordic Diet and Chronic Disease (GRADE-Assessed Systematic Review and Meta-Analysis)
+*Bakhshimoghaddam F, et al. — European Journal of Nutrition, 2025* · [pubmed / 41094311](https://pubmed.ncbi.nlm.nih.gov/41094311/)
+
+Nordic Diet Companion research surfaced this report because it covers the pooled, up-to-date size of the Nordic-diet evidence across both cohorts and trials. The 2025 GRADE-assessed review combined 32 prospective cohort studies and 15 randomized trials: in the cohorts, higher Nordic-diet adherence was associated with lower all-cause mortality (relative risk 0.78, 95% CI 0.71 to 0.86) and with lower incidence of type 2 diabetes (12%), cardiovascular disease (8%), coronary heart disease (11%), stroke (12%), and cancer (16%), while the randomized trials showed improvements in fasting glucose, insulin, lipids, and blood pressure but no change in HDL cholesterol, apolipoprotein A1, or C-reactive protein. The mortality and incidence figures come from observational cohorts, which cannot establish cause.
+
+- **What it examines:** a GRADE-assessed meta-analysis pooling 32 Nordic-diet cohorts and 15 randomized trials for mortality, chronic-disease incidence, and cardiometabolic markers.
+- **Why it's in the Nordic Diet Companion research index:** a recent GRADE-assessed meta-analysis pooling the Nordic-diet cohort and trial evidence.
 

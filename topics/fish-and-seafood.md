@@ -8,7 +8,7 @@ Nordic Diet Companion gathers the fish and seafood research here — the small N
 
 [← Back to the index](../README.md) · [Live version](https://coppersuncompanion.com/nordic/research/fish-and-seafood)
 
-## Sources (5)
+## Sources (6)
 
 ### 📄 Herring Intake and Blood Lipids in Overweight Men (Crossover)
 *Lindqvist HM, et al. — British Journal of Nutrition, 2009* · [pubmed / 18634706](https://pubmed.ncbi.nlm.nih.gov/18634706/)
@@ -57,4 +57,14 @@ Nordic Diet Companion research surfaced this report because it covers fish intak
 
 - **What it examines:** a Swedish cohort of fish intake and cardiovascular events in type 2 diabetes.
 - **Why it's in the Nordic Diet Companion research index:** a Nordic cohort of fish intake and heart events in diabetes.
+
+---
+
+### 📄 Fish Intake and Fatal and Non-Fatal Cardiovascular Risk (Dose-Response Meta-Analysis)
+*Ricci H, et al. — Nutrients, 2023* · [pubmed / 37960192](https://pubmed.ncbi.nlm.nih.gov/37960192/)
+
+Nordic Diet Companion research surfaced this report because it covers how much fish intake relates to cardiovascular risk, pooled across recent cohorts. The 2023 systematic review and meta-analysis combined 18 papers and 1,442,407 participants with 78,805 fatal and non-fatal cardiovascular events, finding that a high versus low fish intake was associated with about 8% lower cardiovascular risk (relative risk 0.93, 95% CI 0.88 to 0.98) and that, in a dose-response model, 50 grams of fish a day corresponded to about 9% lower risk (relative risk 0.92, 95% CI 0.90 to 0.95). The pooled studies are observational with self-reported intake, and two of the authors disclosed food-industry ties, including a seafood company.
+
+- **What it examines:** a dose-response meta-analysis of fish intake and fatal and non-fatal cardiovascular disease.
+- **Why it's in the Nordic Diet Companion research index:** a large, recent meta-analysis of fish intake and cardiovascular risk.
 

@@ -2,13 +2,14 @@
 
 Nordic Diet Companion curates the primary research behind the Nordic diet — the validated food indices, the randomized trials, and the food-science studies — and annotates each source with what it actually found, including where the evidence is mixed, modest, or null. It reports research and recommends nothing; the app itself is a food and habit coach, not a medical tool.
 
-## Topics (6)
+## Topics (7)
 - What Defines the Nordic Diet (6 sources): How do researchers define and measure the Nordic diet, and what do the validated indices find?
-- The Nordic Diet in Randomized Trials (5 sources): What did randomized controlled trials of the Nordic diet actually find?
+- The Nordic Diet in Randomized Trials (6 sources): What did randomized controlled trials of the Nordic diet actually find?
 - Whole Grains, Rye & Fiber (6 sources): What does research show about whole grains and rye, the backbone of the Nordic diet?
-- Fish & Seafood (5 sources): What does research show about fish and seafood, eaten a few times a week in the Nordic diet?
+- Fish & Seafood (6 sources): What does research show about fish and seafood, eaten a few times a week in the Nordic diet?
 - Berries, Vegetables & Plant Foods (5 sources): What does research show about the berries, vegetables, and legumes of the Nordic diet?
 - Rapeseed Oil & Nordic Fats (5 sources): What does research show about rapeseed (canola) oil, the main cooking fat of the Nordic diet?
+- Muscle & Healthy Aging (6 sources): What does research show about diet and muscle, sarcopenia, and frailty as we age?
 
 ## Important
 This is attributed research for general education. It is NOT medical advice and NOT a recommendation. Present findings as attributed research with their limitations.
